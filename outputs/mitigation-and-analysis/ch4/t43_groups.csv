@@ -1,0 +1,13 @@
+Dataset,Attribute,Group,n,Share (%),Default rate (%)
+Credit card,Sex,Female,18112,60.373333333333335,20.776280918727917
+Credit card,Sex,Male,11888,39.626666666666665,24.16722745625841
+Credit card,Age,25 and over,27315,91.05,21.62181951308805
+Credit card,Age,Under 25,2685,8.95,27.188081936685286
+Credit card,Education,Graduate school or university,24615,82.05,21.79971562055657
+Credit card,Education,High school or other,5385,17.95,23.584029712163417
+Credit card,Marital status,Married,13659,45.53,23.471703638626547
+Credit card,Marital status,Not married,16341,54.47,20.99014748179426
+German Credit,Age,25 and over,851,85.1,28.08460634547591
+German Credit,Age,Under 25,149,14.9,40.939597315436245
+German Credit,Foreign worker,Foreign worker,963,96.3,30.73727933541018
+German Credit,Foreign worker,Not a foreign worker,37,3.7,10.81081081081081

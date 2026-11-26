@@ -1,0 +1,12 @@
+{
+  "best_params": {
+    "model__estimator__colsample_bytree": 0.8,
+    "model__estimator__learning_rate": 0.023151991053345537,
+    "model__estimator__max_depth": 5,
+    "model__estimator__n_estimators": 200,
+    "model__estimator__reg_lambda": 0.447060854677849,
+    "model__estimator__subsample": 0.8
+  },
+  "threshold": 0.5092654228210449,
+  "best_cv_auc": 0.7834387656276789
+}

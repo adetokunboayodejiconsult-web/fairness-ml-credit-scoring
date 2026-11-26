@@ -1,0 +1,31 @@
+Dataset,Attribute (privileged),Model,DPD,EOD [95% CI],DIR
+Credit card,Sex (women),Logistic Regression,-0.024,"0.030 [0.005, 0.092]",0.968
+Credit card,Sex (women),LDA,-0.018,"0.016 [0.005, 0.078]",0.977
+Credit card,Sex (women),Random Forest,-0.030,"0.037 [0.006, 0.099]",0.960
+Credit card,Sex (women),XGBoost,-0.029,"0.024 [0.006, 0.088]",0.961
+Credit card,Sex (women),LightGBM,-0.032,"0.029 [0.007, 0.095]",0.959
+Credit card,Age (25 and over),Logistic Regression,-0.140,"0.132 [0.078, 0.224]",0.815
+Credit card,Age (25 and over),LDA,-0.089,"0.074 [0.031, 0.163]",0.886
+Credit card,Age (25 and over),Random Forest,-0.123,"0.100 [0.060, 0.173]",0.837
+Credit card,Age (25 and over),XGBoost,-0.142,"0.119 [0.079, 0.189]",0.807
+Credit card,Age (25 and over),LightGBM,-0.101,"0.073 [0.042, 0.163]",0.870
+Credit card,Education (graduate or university),Logistic Regression,-0.012,"0.013 [0.006, 0.101]",0.984
+Credit card,Education (graduate or university),LDA,-0.010,"0.017 [0.006, 0.102]",0.987
+Credit card,Education (graduate or university),Random Forest,-0.017,"0.023 [0.009, 0.098]",0.977
+Credit card,Education (graduate or university),XGBoost,-0.025,"0.029 [0.010, 0.094]",0.966
+Credit card,Education (graduate or university),LightGBM,-0.019,"0.024 [0.011, 0.098]",0.975
+Credit card,Marital status (not married),Logistic Regression,0.008,"0.019 [0.008, 0.076]",1.010
+Credit card,Marital status (not married),LDA,0.005,"0.012 [0.005, 0.068]",1.007
+Credit card,Marital status (not married),Random Forest,0.006,"0.014 [0.006, 0.068]",1.009
+Credit card,Marital status (not married),XGBoost,0.015,"0.023 [0.009, 0.070]",1.022
+Credit card,Marital status (not married),LightGBM,0.009,"0.016 [0.007, 0.070]",1.012
+German Credit,Age (25 and over),Logistic Regression,-0.310,"0.277 [0.113, 0.599]",0.569
+German Credit,Age (25 and over),LDA,-0.396,"0.410 [0.191, 0.659]",0.314
+German Credit,Age (25 and over),Random Forest,-0.318,"0.301 [0.154, 0.548]",0.364
+German Credit,Age (25 and over),XGBoost,-0.342,"0.298 [0.126, 0.591]",0.570
+German Credit,Age (25 and over),LightGBM,-0.332,"0.278 [0.159, 0.579]",0.523
+German Credit,Foreign worker (not a foreign worker),Logistic Regression,-0.340,"0.591 [0.443, 0.743]",0.660
+German Credit,Foreign worker (not a foreign worker),LDA,-0.326,"0.350 [0.262, 0.441]",0.608
+German Credit,Foreign worker (not a foreign worker),Random Forest,-0.396,"0.450 [0.353, 0.552]",0.525
+German Credit,Foreign worker (not a foreign worker),XGBoost,-0.264,"0.568 [0.406, 0.725]",0.736
+German Credit,Foreign worker (not a foreign worker),LightGBM,-0.194,"0.341 [0.233, 0.487]",0.767

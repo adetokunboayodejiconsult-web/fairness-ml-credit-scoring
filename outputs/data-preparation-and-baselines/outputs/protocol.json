@@ -1,0 +1,76 @@
+{
+  "stage": "preparation only; no fitted models or performance estimates",
+  "age_cutoff": 25,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "primary_attributes_provisional": {
+    "taiwan": "sex",
+    "german": "age"
+  },
+  "target": "1=default/bad risk; 0=non-default/good risk",
+  "favourable_decision_for_future_DPD_DIR": "predicted non-default (0)",
+  "input_sha256": {
+    "default+of+credit+card+clients.zip": "56c885f84457f6680f8438f02bfcdac9579323d8a94465ee5f26e32baa727602",
+    "statlog+german+credit+data (2).zip": "e12d9d5def6845c0622634a1cd2ab87fa470668c4298f1ec52a4e403376a435b"
+  },
+  "datasets": {
+    "taiwan": {
+      "categorical_predictors": [
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6"
+      ],
+      "numeric_predictors": [
+        "LIMIT_BAL",
+        "BILL_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "credit_utilisation",
+        "months_delayed",
+        "payment_to_bill_ratio"
+      ],
+      "feature_patterns_crossing_split_42": 86
+    },
+    "german": {
+      "categorical_predictors": [
+        "A1",
+        "A3",
+        "A4",
+        "A6",
+        "A7",
+        "A10",
+        "A12",
+        "A14",
+        "A15",
+        "A17",
+        "A19"
+      ],
+      "numeric_predictors": [
+        "A2",
+        "A5",
+        "A8",
+        "A11",
+        "A16",
+        "A18"
+      ],
+      "feature_patterns_crossing_split_42": 0
+    }
+  }
+}

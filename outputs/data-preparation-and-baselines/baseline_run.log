@@ -1,0 +1,21 @@
+START german seed=42 LogisticRegression: 30 candidates x 5 CV folds
+DONE german LogisticRegression: AUC=0.7932, F1=0.5532, seconds=1.8
+START german seed=42 LDA: 30 candidates x 5 CV folds
+DONE german LDA: AUC=0.7932, F1=0.6325, seconds=0.8
+START german seed=42 RandomForest: 30 candidates x 5 CV folds
+DONE german RandomForest: AUC=0.7951, F1=0.5827, seconds=11.1
+START german seed=42 XGBoost: 30 candidates x 5 CV folds
+DONE german XGBoost: AUC=0.8298, F1=0.6024, seconds=2.3
+START german seed=42 LightGBM: 30 candidates x 5 CV folds
+DONE german LightGBM: AUC=0.8004, F1=0.6122, seconds=2.3
+START taiwan seed=42 LogisticRegression: 30 candidates x 5 CV folds
+DONE taiwan LogisticRegression: AUC=0.7772, F1=0.5271, seconds=18.5
+START taiwan seed=42 LDA: 30 candidates x 5 CV folds
+DONE taiwan LDA: AUC=0.7785, F1=0.5339, seconds=18.1
+START taiwan seed=42 RandomForest: 30 candidates x 5 CV folds
+DONE taiwan RandomForest: AUC=0.7945, F1=0.5545, seconds=466.0
+START taiwan seed=42 XGBoost: 30 candidates x 5 CV folds
+DONE taiwan XGBoost: AUC=0.7943, F1=0.5491, seconds=25.5
+START taiwan seed=42 LightGBM: 30 candidates x 5 CV folds
+DONE taiwan LightGBM: AUC=0.7927, F1=0.5538, seconds=21.3
+ALL REQUESTED BASELINES COMPLETE

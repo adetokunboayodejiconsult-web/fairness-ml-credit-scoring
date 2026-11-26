@@ -1,0 +1,31 @@
+Dataset,Model,Condition,SHAP W (all),SHAP W (top 5),SHAP W (mid),LIME W (all),LIME W (top 5),LIME W (mid)
+Credit card,Logistic Regression,Baseline,0.944,1.000,0.547,0.936,0.982,0.150
+Credit card,Logistic Regression,Reweighing,0.945,1.000,0.515,0.933,0.982,0.162
+Credit card,Logistic Regression,Disparate Impact Remover,0.919,1.000,0.706,0.954,1.000,0.523
+Credit card,LDA,Baseline,0.950,1.000,0.424,0.938,0.958,0.301
+Credit card,LDA,Reweighing,0.777,0.952,0.043,0.743,0.862,0.029
+Credit card,LDA,Disparate Impact Remover,0.939,1.000,0.819,0.947,0.982,0.843
+Credit card,Random Forest,Baseline,0.986,0.950,0.928,0.980,0.982,0.867
+Credit card,Random Forest,Reweighing,0.986,0.952,0.949,0.982,0.962,0.887
+Credit card,Random Forest,Disparate Impact Remover,0.987,0.946,0.954,0.987,0.934,0.839
+Credit card,XGBoost,Baseline,0.961,1.000,0.833,0.907,0.862,0.681
+Credit card,XGBoost,Reweighing,0.965,1.000,0.850,0.888,0.862,0.734
+Credit card,XGBoost,Disparate Impact Remover,0.963,1.000,0.794,0.908,0.892,0.650
+Credit card,LightGBM,Baseline,0.971,1.000,0.793,0.907,1.000,0.802
+Credit card,LightGBM,Reweighing,0.968,1.000,0.784,0.894,0.968,0.728
+Credit card,LightGBM,Disparate Impact Remover,0.964,1.000,0.889,0.889,0.958,0.695
+German Credit,Logistic Regression,Baseline,0.965,0.934,0.813,0.949,0.902,0.815
+German Credit,Logistic Regression,Reweighing,0.967,0.918,0.903,0.965,0.968,0.797
+German Credit,Logistic Regression,Disparate Impact Remover,0.959,0.870,0.760,0.912,0.902,0.695
+German Credit,LDA,Baseline,0.967,0.934,0.834,0.956,0.932,0.851
+German Credit,LDA,Reweighing,0.823,0.754,0.322,0.800,0.824,0.216
+German Credit,LDA,Disparate Impact Remover,0.963,0.850,0.775,0.909,0.932,0.725
+German Credit,Random Forest,Baseline,0.956,0.856,0.701,0.924,0.920,0.643
+German Credit,Random Forest,Reweighing,0.957,0.898,0.794,0.920,0.926,0.671
+German Credit,Random Forest,Disparate Impact Remover,0.934,0.838,0.736,0.913,0.916,0.602
+German Credit,XGBoost,Baseline,0.952,0.968,0.523,0.908,0.934,0.594
+German Credit,XGBoost,Reweighing,0.952,0.964,0.616,0.921,0.910,0.578
+German Credit,XGBoost,Disparate Impact Remover,0.942,0.968,0.694,0.899,0.926,0.487
+German Credit,LightGBM,Baseline,0.928,0.962,0.582,0.891,0.908,0.810
+German Credit,LightGBM,Reweighing,0.913,0.934,0.662,0.879,0.904,0.574
+German Credit,LightGBM,Disparate Impact Remover,0.894,0.862,0.690,0.850,0.926,0.277

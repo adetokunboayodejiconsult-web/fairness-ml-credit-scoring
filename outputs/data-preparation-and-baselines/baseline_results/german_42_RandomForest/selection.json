@@ -1,0 +1,10 @@
+{
+  "best_params": {
+    "model__estimator__n_estimators": 100,
+    "model__estimator__min_samples_leaf": 2,
+    "model__estimator__max_features": "sqrt",
+    "model__estimator__max_depth": 10
+  },
+  "threshold": 0.3429450896848602,
+  "best_cv_auc": 0.7764820213799807
+}

@@ -1,0 +1,11 @@
+{
+  "best_params": {
+    "model__estimator__learning_rate": 0.020255926514662966,
+    "model__estimator__min_child_samples": 50,
+    "model__estimator__n_estimators": 300,
+    "model__estimator__num_leaves": 7,
+    "model__estimator__reg_lambda": 2.646573170201433
+  },
+  "threshold": 0.5797396130630836,
+  "best_cv_auc": 0.7829074632111332
+}

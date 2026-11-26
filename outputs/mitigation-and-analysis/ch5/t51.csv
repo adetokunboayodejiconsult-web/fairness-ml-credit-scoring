@@ -1,0 +1,11 @@
+Dataset,Model,AUC-ROC,Gini,KS,Precision,Recall,F1,Brier,"AUC, five splits"
+Credit card,Logistic Regression,0.777,0.554,0.422,0.492,0.568,0.527,0.183,0.770 (0.007)
+Credit card,LDA,0.778,0.557,0.421,0.534,0.534,0.534,0.176,0.770 (0.008)
+Credit card,Random Forest,0.794,0.589,0.450,0.518,0.596,0.554,0.167,0.782 (0.008)
+Credit card,XGBoost,0.794,0.589,0.444,0.496,0.615,0.549,0.173,0.783 (0.008)
+Credit card,LightGBM,0.793,0.585,0.437,0.544,0.564,0.554,0.177,0.783 (0.007)
+German Credit,Logistic Regression,0.793,0.586,0.517,0.531,0.578,0.553,0.218,0.772 (0.017)
+German Credit,LDA,0.793,0.586,0.508,0.514,0.822,0.632,0.190,0.770 (0.017)
+German Credit,Random Forest,0.795,0.590,0.502,0.451,0.822,0.583,0.168,0.761 (0.026)
+German Credit,XGBoost,0.830,0.660,0.517,0.658,0.556,0.602,0.168,0.770 (0.041)
+German Credit,LightGBM,0.800,0.601,0.537,0.566,0.667,0.612,0.180,0.760 (0.035)

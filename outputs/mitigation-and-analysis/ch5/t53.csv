@@ -1,0 +1,19 @@
+Scenario,Technique,Stage,Models,Mean ΔAUC,Mean Δ balanced accuracy,Mean ΔEOD,EOD reduced,Balanced (AUC rule)
+"Credit card, sex",Reweighing,Pre,5,+0.000,+0.000,+0.002,2 of 5,2 of 5
+"Credit card, sex",Disparate Impact Remover,Pre,5,+0.000,-0.000,-0.003,3 of 5,3 of 5
+"Credit card, sex",Exponentiated Gradient,In,4,-0.062,+0.000,-0.010,3 of 4,0 of 4
+"Credit card, sex",Adversarial Debiasing,In,1,+0.001,+0.005,+0.002,0 of 1,0 of 1
+"Credit card, sex",Threshold Optimizer,Post,5,-0.065,-0.012,+0.005,1 of 5,0 of 5
+"Credit card, sex",Calibrated Equalized Odds,Post,5,+0.000,+0.000,+0.000,0 of 5,0 of 5
+"Credit card, age",Reweighing,Pre,5,+0.000,-0.001,-0.010,4 of 5,4 of 5
+"Credit card, age",Disparate Impact Remover,Pre,5,-0.001,-0.001,-0.053,5 of 5,5 of 5
+"Credit card, age",Exponentiated Gradient,In,4,-0.062,+0.002,-0.078,4 of 4,0 of 4
+"Credit card, age",Adversarial Debiasing,In,1,+0.001,+0.004,-0.011,1 of 1,1 of 1
+"Credit card, age",Threshold Optimizer,Post,5,-0.065,+0.001,-0.034,5 of 5,0 of 5
+"Credit card, age",Calibrated Equalized Odds,Post,5,+0.000,+0.000,+0.000,0 of 5,0 of 5
+"German Credit, age",Reweighing,Pre,5,-0.004,+0.010,+0.027,2 of 5,2 of 5
+"German Credit, age",Disparate Impact Remover,Pre,5,-0.008,-0.009,+0.110,0 of 5,0 of 5
+"German Credit, age",Exponentiated Gradient,In,4,-0.066,+0.015,+0.043,2 of 4,0 of 4
+"German Credit, age",Adversarial Debiasing,In,1,+0.001,+0.005,+0.110,0 of 1,0 of 1
+"German Credit, age",Threshold Optimizer,Post,5,-0.051,+0.002,-0.027,3 of 5,0 of 5
+"German Credit, age",Calibrated Equalized Odds,Post,5,-0.170,-0.149,-0.114,4 of 5,0 of 5

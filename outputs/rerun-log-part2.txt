@@ -1,0 +1,231 @@
+== stability.py 11:38:14
+german LogisticRegression baseline SHAP: W_all=0.965 W_top5=0.934 W_mid=0.813 top5=A1;A2;A4;A3;A5 (8s)
+german LogisticRegression baseline LIME: W_all=0.949 W_top5=0.902 W_mid=0.815 top5=A1;A14;A2;A4;A6 (8s)
+german LogisticRegression RW       SHAP: W_all=0.967 W_top5=0.918 W_mid=0.903 top5=A1;A4;A2;A3;A5 (8s)
+german LogisticRegression RW       LIME: W_all=0.965 W_top5=0.968 W_mid=0.797 top5=A1;A14;A2;A4;A6 (8s)
+german LogisticRegression DIR      SHAP: W_all=0.959 W_top5=0.870 W_mid=0.760 top5=A1;A2;A4;A5;A3 (9s)
+german LogisticRegression DIR      LIME: W_all=0.912 W_top5=0.902 W_mid=0.695 top5=A1;A14;A2;A4;A6 (9s)
+german LDA                baseline SHAP: W_all=0.967 W_top5=0.934 W_mid=0.834 top5=A1;A2;A4;A3;A5 (9s)
+german LDA                baseline LIME: W_all=0.956 W_top5=0.932 W_mid=0.851 top5=A1;A14;A2;A6;A4 (9s)
+german LDA                RW       SHAP: W_all=0.823 W_top5=0.754 W_mid=0.322 top5=A1;A4;A2;A5;A3 (8s)
+german LDA                RW       LIME: W_all=0.800 W_top5=0.824 W_mid=0.216 top5=A1;A14;A2;A4;A15 (8s)
+german LDA                DIR      SHAP: W_all=0.963 W_top5=0.850 W_mid=0.775 top5=A1;A2;A4;A5;A3 (9s)
+german LDA                DIR      LIME: W_all=0.909 W_top5=0.932 W_mid=0.725 top5=A1;A14;A2;A6;A4 (9s)
+german RandomForest       baseline SHAP: W_all=0.956 W_top5=0.856 W_mid=0.701 top5=A1;A2;A5;A3;A6 (25s)
+german RandomForest       baseline LIME: W_all=0.924 W_top5=0.920 W_mid=0.643 top5=A1;A14;A2;A6;A3 (25s)
+german RandomForest       RW       SHAP: W_all=0.957 W_top5=0.898 W_mid=0.794 top5=A1;A2;A5;A14;A4 (24s)
+german RandomForest       RW       LIME: W_all=0.920 W_top5=0.926 W_mid=0.671 top5=A1;A14;A2;A6;A3 (24s)
+german RandomForest       DIR      SHAP: W_all=0.934 W_top5=0.838 W_mid=0.736 top5=A1;A2;A5;A3;A14 (25s)
+german RandomForest       DIR      LIME: W_all=0.913 W_top5=0.916 W_mid=0.602 top5=A1;A14;A2;A6;A3 (25s)
+german XGBoost            baseline SHAP: W_all=0.952 W_top5=0.968 W_mid=0.523 top5=A1;A2;A5;A4;A3 (10s)
+german XGBoost            baseline LIME: W_all=0.908 W_top5=0.934 W_mid=0.594 top5=A1;A2;A14;A5;A15 (10s)
+german XGBoost            RW       SHAP: W_all=0.952 W_top5=0.964 W_mid=0.616 top5=A1;A2;A5;A4;A3 (10s)
+german XGBoost            RW       LIME: W_all=0.921 W_top5=0.910 W_mid=0.578 top5=A1;A2;A14;A5;A4 (10s)
+german XGBoost            DIR      SHAP: W_all=0.942 W_top5=0.968 W_mid=0.694 top5=A1;A2;A5;A4;A3 (10s)
+german XGBoost            DIR      LIME: W_all=0.899 W_top5=0.926 W_mid=0.487 top5=A1;A2;A14;A5;A6 (10s)
+german LightGBM           baseline SHAP: W_all=0.928 W_top5=0.962 W_mid=0.582 top5=A1;A2;A5;A3;A4 (10s)
+german LightGBM           baseline LIME: W_all=0.891 W_top5=0.908 W_mid=0.810 top5=A1;A2;A14;A3;A5 (10s)
+german LightGBM           RW       SHAP: W_all=0.913 W_top5=0.934 W_mid=0.662 top5=A1;A2;A5;A3;A4 (10s)
+german LightGBM           RW       LIME: W_all=0.879 W_top5=0.904 W_mid=0.574 top5=A1;A14;A2;A5;A3 (10s)
+german LightGBM           DIR      SHAP: W_all=0.894 W_top5=0.862 W_mid=0.690 top5=A1;A2;A3;A5;A4 (10s)
+german LightGBM           DIR      LIME: W_all=0.850 W_top5=0.926 W_mid=0.277 top5=A1;A2;A14;A3;A6 (10s)
+DONE german
+taiwan LogisticRegression baseline SHAP: W_all=0.944 W_top5=1.000 W_mid=0.547 top5=PAY_0;months_delayed;credit_utilisation;LIMIT_BAL;BILL_AMT3 (19s)
+taiwan LogisticRegression baseline LIME: W_all=0.936 W_top5=0.982 W_mid=0.150 top5=PAY_0;months_delayed;LIMIT_BAL;credit_utilisation;PAY_AMT6 (19s)
+taiwan LogisticRegression RW       SHAP: W_all=0.945 W_top5=1.000 W_mid=0.515 top5=PAY_0;months_delayed;credit_utilisation;LIMIT_BAL;BILL_AMT3 (19s)
+taiwan LogisticRegression RW       LIME: W_all=0.933 W_top5=0.982 W_mid=0.162 top5=PAY_0;months_delayed;LIMIT_BAL;credit_utilisation;PAY_AMT6 (19s)
+taiwan LogisticRegression DIR      SHAP: W_all=0.919 W_top5=1.000 W_mid=0.706 top5=PAY_0;months_delayed;credit_utilisation;LIMIT_BAL;PAY_AMT2 (22s)
+taiwan LogisticRegression DIR      LIME: W_all=0.954 W_top5=1.000 W_mid=0.523 top5=PAY_0;months_delayed;LIMIT_BAL;credit_utilisation;PAY_AMT3 (22s)
+taiwan LDA                baseline SHAP: W_all=0.950 W_top5=1.000 W_mid=0.424 top5=PAY_0;months_delayed;credit_utilisation;LIMIT_BAL;PAY_AMT6 (19s)
+taiwan LDA                baseline LIME: W_all=0.938 W_top5=0.958 W_mid=0.301 top5=PAY_0;months_delayed;LIMIT_BAL;credit_utilisation;PAY_AMT6 (19s)
+taiwan LDA                RW       SHAP: W_all=0.777 W_top5=0.952 W_mid=0.043 top5=PAY_0;months_delayed;credit_utilisation;LIMIT_BAL;BILL_AMT3 (18s)
+taiwan LDA                RW       LIME: W_all=0.743 W_top5=0.862 W_mid=0.029 top5=PAY_0;months_delayed;credit_utilisation;LIMIT_BAL;payment_to_bill_ratio (18s)
+taiwan LDA                DIR      SHAP: W_all=0.939 W_top5=1.000 W_mid=0.819 top5=PAY_0;months_delayed;credit_utilisation;LIMIT_BAL;PAY_AMT2 (21s)
+taiwan LDA                DIR      LIME: W_all=0.947 W_top5=0.982 W_mid=0.843 top5=PAY_0;months_delayed;LIMIT_BAL;credit_utilisation;PAY_AMT3 (21s)
+taiwan RandomForest       baseline SHAP: W_all=0.986 W_top5=0.950 W_mid=0.928 top5=months_delayed;PAY_0;PAY_2;credit_utilisation;payment_to_bill_ratio (193s)
+taiwan RandomForest       baseline LIME: W_all=0.980 W_top5=0.982 W_mid=0.867 top5=months_delayed;PAY_0;payment_to_bill_ratio;PAY_2;LIMIT_BAL (193s)
+taiwan RandomForest       RW       SHAP: W_all=0.986 W_top5=0.952 W_mid=0.949 top5=months_delayed;PAY_0;PAY_2;credit_utilisation;payment_to_bill_ratio (197s)
+taiwan RandomForest       RW       LIME: W_all=0.982 W_top5=0.962 W_mid=0.887 top5=months_delayed;PAY_0;payment_to_bill_ratio;PAY_2;LIMIT_BAL (197s)
+taiwan RandomForest       DIR      SHAP: W_all=0.987 W_top5=0.946 W_mid=0.954 top5=months_delayed;PAY_0;PAY_2;credit_utilisation;payment_to_bill_ratio (206s)
+taiwan RandomForest       DIR      LIME: W_all=0.987 W_top5=0.934 W_mid=0.839 top5=months_delayed;PAY_0;payment_to_bill_ratio;PAY_2;LIMIT_BAL (206s)
+taiwan XGBoost            baseline SHAP: W_all=0.961 W_top5=1.000 W_mid=0.833 top5=months_delayed;PAY_0;credit_utilisation;BILL_AMT1;PAY_AMT2 (21s)
+taiwan XGBoost            baseline LIME: W_all=0.907 W_top5=0.862 W_mid=0.681 top5=months_delayed;PAY_AMT2;PAY_0;credit_utilisation;LIMIT_BAL (21s)
+taiwan XGBoost            RW       SHAP: W_all=0.965 W_top5=1.000 W_mid=0.850 top5=months_delayed;PAY_0;credit_utilisation;BILL_AMT1;PAY_AMT2 (21s)
+taiwan XGBoost            RW       LIME: W_all=0.888 W_top5=0.862 W_mid=0.734 top5=months_delayed;PAY_AMT2;PAY_0;credit_utilisation;LIMIT_BAL (21s)
+taiwan XGBoost            DIR      SHAP: W_all=0.963 W_top5=1.000 W_mid=0.794 top5=months_delayed;PAY_0;credit_utilisation;BILL_AMT1;LIMIT_BAL (23s)
+taiwan XGBoost            DIR      LIME: W_all=0.908 W_top5=0.892 W_mid=0.650 top5=months_delayed;PAY_AMT2;PAY_0;credit_utilisation;LIMIT_BAL (23s)
+taiwan LightGBM           baseline SHAP: W_all=0.971 W_top5=1.000 W_mid=0.793 top5=months_delayed;PAY_0;credit_utilisation;BILL_AMT1;PAY_AMT2 (21s)
+taiwan LightGBM           baseline LIME: W_all=0.907 W_top5=1.000 W_mid=0.802 top5=months_delayed;PAY_0;PAY_AMT2;credit_utilisation;LIMIT_BAL (21s)
+taiwan LightGBM           RW       SHAP: W_all=0.968 W_top5=1.000 W_mid=0.784 top5=months_delayed;PAY_0;credit_utilisation;BILL_AMT1;PAY_AMT2 (20s)
+taiwan LightGBM           RW       LIME: W_all=0.894 W_top5=0.968 W_mid=0.728 top5=months_delayed;PAY_0;PAY_AMT2;credit_utilisation;LIMIT_BAL (20s)
+taiwan LightGBM           DIR      SHAP: W_all=0.964 W_top5=1.000 W_mid=0.889 top5=months_delayed;PAY_0;credit_utilisation;BILL_AMT1;LIMIT_BAL (24s)
+taiwan LightGBM           DIR      LIME: W_all=0.889 W_top5=0.958 W_mid=0.695 top5=months_delayed;PAY_0;PAY_AMT2;credit_utilisation;LIMIT_BAL (24s)
+DONE taiwan
+== ch4.py 11:55:31
+ },
+ "corr_gr": {
+  "A2": 0.215,
+  "A5": 0.155,
+  "A8": 0.072,
+  "A11": 0.003,
+  "A13": -0.091,
+  "A16": -0.046,
+  "A18": -0.003
+ }
+}
+                          Variable      N        Mean          SD         Min      Median          Max
+0               Credit limit (NT$)  30000  167484.323  129747.662   10000.000  140000.000  1000000.000
+1                      Age (years)  30000      35.486       9.218      21.000      34.000       79.000
+2     Bill amount, September (NT$)  30000   51223.331   73635.861 -165580.000   22381.500   964511.000
+3  Payment amount, September (NT$)  30000    5663.580   16563.280       0.000    2100.000   873552.000
+4               Credit utilisation  30000       0.373       0.352      -0.233       0.285        5.364
+5                   Months delayed  30000       0.834       1.554       0.000       0.000        6.000
+6            Payment-to-bill ratio  28594       0.577      20.688       0.000       0.114     3333.750
+                        Variable     N      Mean        SD  Min  Median    Max
+0              Duration (months)  1000    20.903    12.059    4    18.0     72
+1             Credit amount (DM)  1000  3271.258  2822.737  250  2319.5  18424
+2  Instalment rate (% of income)  1000     2.973     1.119    1     3.0      4
+3      Present residence (years)  1000     2.845     1.104    1     3.0      4
+4                    Age (years)  1000    35.546    11.375   19    33.0     75
+5       Existing credits at bank  1000     1.407     0.578    1     1.0      4
+6  People liable for maintenance  1000     1.155     0.362    1     1.0      2
+          Dataset       Attribute                          Group      n  Share (%)  Default rate (%)
+0     Credit card             Sex                         Female  18112      60.37             20.78
+1     Credit card             Sex                           Male  11888      39.63             24.17
+2     Credit card             Age                    25 and over  27315      91.05             21.62
+3     Credit card             Age                       Under 25   2685       8.95             27.19
+4     Credit card       Education  Graduate school or university  24615      82.05             21.80
+5     Credit card       Education           High school or other   5385      17.95             23.58
+6     Credit card  Marital status                        Married  13659      45.53             23.47
+7     Credit card  Marital status                    Not married  16341      54.47             20.99
+8   German Credit             Age                    25 and over    851      85.10             28.08
+9   German Credit             Age                       Under 25    149      14.90             40.94
+10  German Credit  Foreign worker                 Foreign worker    963      96.30             30.74
+11  German Credit  Foreign worker           Not a foreign worker     37       3.70             10.81
+== ch5_analysis.py 11:55:33
+                              dAUC  dBACC   dEOD  eod_reduced  eod_reduced_sig  balanced_auc_0.02  balanced_bacc_0.02
+dataset attribute technique                                                                                          
+german  age       AD         0.001  0.005  0.110         0.00              0.0                0.0                0.00
+                  CEO       -0.170 -0.149 -0.114         0.80              0.0                0.0                0.00
+                  DIR       -0.008 -0.009  0.110         0.00              0.0                0.0                0.00
+                  EG        -0.066  0.015  0.043         0.50              0.0                0.0                0.50
+                  RW        -0.004  0.010  0.027         0.40              0.0                0.4                0.20
+                  TO        -0.051  0.002 -0.027         0.60              0.0                0.0                0.40
+taiwan  age       AD         0.001  0.004 -0.011         1.00              0.0                1.0                1.00
+                  CEO        0.000  0.000  0.000         0.00              0.0                0.0                0.00
+                  DIR       -0.001 -0.001 -0.053         1.00              0.4                1.0                1.00
+                  EG        -0.062  0.002 -0.078         1.00              0.0                0.0                1.00
+                  RW         0.000 -0.001 -0.010         0.80              0.0                0.8                0.80
+                  TO        -0.065  0.001 -0.034         1.00              0.4                0.0                1.00
+        sex       AD         0.001  0.005  0.002         0.00              0.0                0.0                0.00
+                  CEO        0.000  0.000  0.000         0.00              0.0                0.0                0.00
+                  DIR        0.000 -0.000 -0.003         0.60              0.0                0.6                0.60
+                  EG        -0.062  0.000 -0.010         0.75              0.0                0.0                0.75
+                  RW         0.000  0.000  0.002         0.40              0.0                0.4                0.40
+                  TO        -0.065 -0.012  0.005         0.20              0.0                0.0                0.20
+== ch5_robust.py 11:59:13
+                            RandomForest           0.782   0.008     0.050   0.029    0.022    0.100  5
+                            XGBoost                0.783   0.008     0.050   0.031    0.021    0.099  5
+AGE30 baseline EOD
+           mean    min    max
+dataset                     
+german   0.204  0.143  0.256
+taiwan   0.051  0.042  0.064
+                    dEOD   dAUC  reduced  n
+dataset technique                          
+german  AD         0.050  0.002        0  1
+        CEO        0.244 -0.139        1  5
+        DIR        0.172 -0.008        2  5
+        EG        -0.001 -0.064        2  4
+        RW         0.050 -0.012        0  5
+        TO        -0.002 -0.057        3  5
+taiwan  AD        -0.003 -0.000        1  1
+        CEO        0.000  0.000        0  5
+        DIR       -0.027  0.000        5  5
+        EG        -0.024 -0.063        4  4
+        RW        -0.006 -0.001        3  5
+        TO        -0.020 -0.060        4  5
+  dataset               model  auc_cw  auc_smote  f1_cw  f1_smote
+0  german  LogisticRegression   0.793      0.685  0.553     0.500
+1  german                 LDA   0.793      0.680  0.632     0.472
+2  german        RandomForest   0.795      0.743  0.583     0.569
+3  german             XGBoost   0.830      0.756  0.602     0.562
+4  german            LightGBM   0.800      0.721  0.612     0.544
+5  taiwan  LogisticRegression   0.777      0.769  0.527     0.530
+6  taiwan                 LDA   0.778      0.771  0.534     0.530
+7  taiwan        RandomForest   0.794      0.786  0.554     0.555
+8  taiwan             XGBoost   0.794      0.779  0.549     0.547
+9  taiwan            LightGBM   0.793      0.780  0.554     0.539
+                        EOD_cw    EOD
+dataset attribute                    
+german  age              0.313  0.369
+        foreign_worker   0.460  0.536
+taiwan  age              0.100  0.115
+        education        0.021  0.037
+        marriage         0.017  0.014
+        sex              0.027  0.026
+== ch5_stab.py 11:59:15
+                          W_all               W_top5                W_mid              
+                           mean    min    max   mean    min    max   mean    min    max
+dataset method condition                                                               
+german  LIME   DIR        0.897  0.850  0.913  0.920  0.902  0.932  0.557  0.277  0.725
+               RW         0.897  0.800  0.965  0.906  0.824  0.968  0.567  0.216  0.797
+               baseline   0.926  0.891  0.956  0.919  0.902  0.934  0.743  0.594  0.851
+        SHAP   DIR        0.939  0.894  0.963  0.878  0.838  0.968  0.731  0.690  0.775
+               RW         0.922  0.823  0.967  0.894  0.754  0.964  0.659  0.322  0.903
+               baseline   0.954  0.928  0.967  0.931  0.856  0.968  0.691  0.523  0.834
+taiwan  LIME   DIR        0.937  0.889  0.987  0.953  0.892  1.000  0.710  0.523  0.843
+               RW         0.888  0.743  0.982  0.927  0.862  0.982  0.508  0.029  0.887
+               baseline   0.934  0.907  0.980  0.957  0.862  1.000  0.560  0.150  0.867
+        SHAP   DIR        0.954  0.919  0.987  0.989  0.946  1.000  0.833  0.706  0.954
+               RW         0.928  0.777  0.986  0.981  0.952  1.000  0.628  0.043  0.949
+               baseline   0.962  0.944  0.986  0.990  0.950  1.000  0.705  0.424  0.928
+                         spearman        top5_overlap     top1_same      
+                             mean    min         mean min      mean   min
+dataset method condition                                                 
+german  LIME   DIR          0.947  0.904          4.6   4       1.0  True
+               RW           0.971  0.941          4.6   4       1.0  True
+        SHAP   DIR          0.962  0.919          4.8   4       1.0  True
+               RW           0.972  0.961          4.6   3       1.0  True
+taiwan  LIME   DIR          0.953  0.898          4.6   4       1.0  True
+               RW           0.980  0.937          4.8   4       1.0  True
+        SHAP   DIR          0.972  0.923          4.2   4       1.0  True
+               RW           0.990  0.956          4.8   4       1.0  True
+dataset  method
+german   LIME                                        A1;A14;A2;A4;A6
+         SHAP                                         A1;A2;A5;A4;A3
+taiwan   LIME      PAY_0;months_delayed;LIMIT_BAL;credit_utilisat...
+         SHAP      months_delayed;PAY_0;credit_utilisation;BILL_A...
+Name: top5, dtype: object
+== ch5_figs.py 11:59:17
+              Scenario                  Technique Stage Models Mean ΔAUC Mean Δ balanced accuracy Mean ΔEOD EOD reduced Balanced (AUC rule)
+0     Credit card, sex                 Reweighing   Pre      5    +0.000                   +0.000    +0.002      2 of 5              2 of 5
+1     Credit card, sex   Disparate Impact Remover   Pre      5    +0.000                   -0.000    -0.003      3 of 5              3 of 5
+2     Credit card, sex     Exponentiated Gradient    In      4    -0.062                   +0.000    -0.010      3 of 4              0 of 4
+3     Credit card, sex      Adversarial Debiasing    In      1    +0.001                   +0.005    +0.002      0 of 1              0 of 1
+4     Credit card, sex        Threshold Optimizer  Post      5    -0.065                   -0.012    +0.005      1 of 5              0 of 5
+5     Credit card, sex  Calibrated Equalized Odds  Post      5    +0.000                   +0.000    +0.000      0 of 5              0 of 5
+6     Credit card, age                 Reweighing   Pre      5    +0.000                   -0.001    -0.010      4 of 5              4 of 5
+7     Credit card, age   Disparate Impact Remover   Pre      5    -0.001                   -0.001    -0.053      5 of 5              5 of 5
+8     Credit card, age     Exponentiated Gradient    In      4    -0.062                   +0.002    -0.078      4 of 4              0 of 4
+9     Credit card, age      Adversarial Debiasing    In      1    +0.001                   +0.004    -0.011      1 of 1              1 of 1
+10    Credit card, age        Threshold Optimizer  Post      5    -0.065                   +0.001    -0.034      5 of 5              0 of 5
+11    Credit card, age  Calibrated Equalized Odds  Post      5    +0.000                   +0.000    +0.000      0 of 5              0 of 5
+12  German Credit, age                 Reweighing   Pre      5    -0.004                   +0.010    +0.027      2 of 5              2 of 5
+13  German Credit, age   Disparate Impact Remover   Pre      5    -0.008                   -0.009    +0.110      0 of 5              0 of 5
+14  German Credit, age     Exponentiated Gradient    In      4    -0.066                   +0.015    +0.043      2 of 4              0 of 4
+15  German Credit, age      Adversarial Debiasing    In      1    +0.001                   +0.005    +0.110      0 of 1              0 of 1
+16  German Credit, age        Threshold Optimizer  Post      5    -0.051                   +0.002    -0.027      3 of 5              0 of 5
+17  German Credit, age  Calibrated Equalized Odds  Post      5    -0.170                   -0.149    -0.114      4 of 5              0 of 5
+         Dataset                Model AUC-ROC   Gini     KS Precision Recall     F1  Brier AUC, five splits
+0    Credit card  Logistic Regression   0.777  0.554  0.422     0.492  0.568  0.527  0.183    0.770 (0.007)
+1    Credit card                  LDA   0.778  0.557  0.421     0.534  0.534  0.534  0.176    0.770 (0.008)
+2    Credit card        Random Forest   0.794  0.589  0.450     0.518  0.596  0.554  0.167    0.782 (0.008)
+3    Credit card              XGBoost   0.794  0.589  0.444     0.496  0.615  0.549  0.173    0.783 (0.008)
+4    Credit card             LightGBM   0.793  0.585  0.437     0.544  0.564  0.554  0.177    0.783 (0.007)
+5  German Credit  Logistic Regression   0.793  0.586  0.517     0.531  0.578  0.553  0.218    0.772 (0.017)
+6  German Credit                  LDA   0.793  0.586  0.508     0.514  0.822  0.632  0.190    0.770 (0.017)
+7  German Credit        Random Forest   0.795  0.590  0.502     0.451  0.822  0.583  0.168    0.761 (0.026)
+8  German Credit              XGBoost   0.830  0.660  0.517     0.658  0.556  0.602  0.168    0.770 (0.041)
+9  German Credit             LightGBM   0.800  0.601  0.537     0.566  0.667  0.612  0.180    0.760 (0.035)
+ALL FINISHED 11:59:20

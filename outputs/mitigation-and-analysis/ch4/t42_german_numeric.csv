@@ -1,0 +1,8 @@
+Variable,N,Mean,SD,Min,Median,Max
+Duration (months),1000,20.903,12.058814452756375,4,18.0,72
+Credit amount (DM),1000,3271.258,2822.7368759604406,250,2319.5,18424
+Instalment rate (% of income),1000,2.973,1.1187146743126786,1,3.0,4
+Present residence (years),1000,2.845,1.1037178956568536,1,3.0,4
+Age (years),1000,35.546,11.375468574317512,19,33.0,75
+Existing credits at bank,1000,1.407,0.5776544682461002,1,1.0,4
+People liable for maintenance,1000,1.155,0.36208577175319395,1,1.0,2

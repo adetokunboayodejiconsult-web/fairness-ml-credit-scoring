@@ -1,0 +1,7 @@
+{
+  "best_params": {
+    "model__shrinkage": 0.9699098521619943
+  },
+  "threshold": 0.3840417258938429,
+  "best_cv_auc": 0.769290573372206
+}
