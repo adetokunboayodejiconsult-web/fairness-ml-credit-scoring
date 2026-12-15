@@ -49,6 +49,10 @@ Python 3.13 with the library versions in `requirements.txt`.
 
 The scripts contain the folder paths of the machine on which they were run (`/tmp/claude-0/...` and `/mnt/user-data/uploads/...`). Change these to your local folders before running.
 
+## Note on German Credit foreign-worker coding
+
+The Statlog German Credit file codes attribute A20 in reverse (Grömping, 2019): A201 should read "not a foreign worker" and A202 "foreign worker". The scripts and saved outputs keep the original UCI labels, so in them "yes"/"Foreign worker" refers to the 963 applicants who were not foreign workers and "no"/"Not a foreign worker" to the 37 who were. The dissertation reports the corrected labels. Only the labels are affected; every numerical result is unchanged.
+
 ## Reproducibility
 
 The whole pipeline was rerun from the raw archives on 26 November 2026 with the versions above. All 83 result files matched the saved outputs exactly, and all nine figures were pixel-identical.
